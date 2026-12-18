@@ -1,0 +1,13 @@
+{
+  "contract": "samples/contrat_fourniture.txt",
+  "items": [
+    {"type": "obligation", "quote": "Le Fournisseur s'engage à livrer 40 km de câble au plus tard le 15 juin 2027."},
+    {"type": "obligation", "quote": "Le Client doit réceptionner la marchandise dans un délai de 10 jours ouvrés après la livraison."},
+    {"type": "obligation", "quote": "Le Client paiera la somme de 2 400 000 EUR HT en deux échéances égales."},
+    {"type": "penalty", "quote": "En cas de retard de livraison, le Fournisseur versera au Client une pénalité de 0,5 % du prix par semaine de retard, plafonnée à 10 %."},
+    {"type": "obligation", "quote": "Le Fournisseur garantit le câble contre tout défaut de fabrication pendant 24 mois."},
+    {"type": "right", "quote": "Le Client peut exiger le remplacement de toute section défectueuse."},
+    {"type": "right", "quote": "Chaque partie peut résilier le contrat en cas de manquement grave non corrigé dans un délai de 30 jours après mise en demeure."},
+    {"type": "deadline", "quote": "Le présent contrat expire le 31 décembre 2029."}
+  ]
+}

@@ -1,0 +1,30 @@
+CONTRAT DE FOURNITURE DE CÂBLE (exemple fictif pour tester ContractLens)
+
+Entre la société Marine Câbles SA (« le Client ») et la société Optilink SARL (« le Fournisseur »).
+
+Article 1 - Objet
+Le présent contrat a pour objet la fourniture de câble optique sous-marin par le Fournisseur.
+
+Article 2 - Livraison
+Le Fournisseur s'engage à livrer 40 km de câble au plus tard le 15 juin 2027.
+Le Client doit réceptionner la marchandise dans un délai de 10 jours ouvrés après la livraison.
+
+Article 3 - Prix et paiement
+Le Client paiera la somme de 2 400 000 EUR HT en deux échéances égales.
+Le paiement est effectué par virement sur le compte IBAN FR76 1027 8060 0000 0204 4560 112.
+
+Article 4 - Pénalités
+En cas de retard de livraison, le Fournisseur versera au Client une pénalité de 0,5 % du prix par semaine de retard, plafonnée à 10 %.
+
+Article 5 - Garantie
+Le Fournisseur garantit le câble contre tout défaut de fabrication pendant 24 mois.
+Le Client peut exiger le remplacement de toute section défectueuse.
+
+Article 6 - Résiliation
+Chaque partie peut résilier le contrat en cas de manquement grave non corrigé dans un délai de 30 jours après mise en demeure.
+
+Article 7 - Durée
+Le présent contrat expire le 31 décembre 2029.
+
+Article 8 - Correspondance
+Toute correspondance est adressée à contrats@optilink.example.

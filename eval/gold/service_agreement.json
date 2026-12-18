@@ -1,0 +1,11 @@
+{
+  "contract": "samples/service_agreement.txt",
+  "items": [
+    {"type": "obligation", "quote": "The Supplier shall deliver the maintenance plan no later than 2027-03-31."},
+    {"type": "obligation", "quote": "The Customer shall give the Supplier access to its sites within 5 business days of a request."},
+    {"type": "obligation", "quote": "The Customer shall pay the annual fee of 120,000 EUR within 30 days of receiving the invoice."},
+    {"type": "penalty", "quote": "If an intervention is late, the Supplier shall pay a penalty of 1,500 EUR per day of delay."},
+    {"type": "right", "quote": "The Customer may terminate this agreement with 90 days' written notice."},
+    {"type": "obligation", "quote": "Each party shall keep the other party's technical information confidential for 5 years."}
+  ]
+}
